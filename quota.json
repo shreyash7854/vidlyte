@@ -1,0 +1,31 @@
+{
+  "kind": "quota",
+  "ok": true,
+  "checked_at": "2026-12-05T19:14:06.087Z",
+  "window_start": "2026-12-05T00:00:00.000Z",
+  "daily_limit": 100000,
+  "requests": 3025,
+  "percent": 3,
+  "level": "ok",
+  "warn_pct": 70,
+  "critical_pct": 90,
+  "top_scripts": [
+    {
+      "script": "vid",
+      "requests": 3025
+    }
+  ],
+  "alert": {
+    "sent": false,
+    "skipped": "not_needed"
+  },
+  "_meta": {
+    "kind": "quota",
+    "published_at": "2026-12-05T19:14:06.507Z",
+    "workflow": "Workers quota guard",
+    "run_id": "47558379842",
+    "run_url": "https://github.com/shreyash7854/vidlyte/actions/runs/47558379842",
+    "ref": "main",
+    "event": "schedule"
+  }
+}
