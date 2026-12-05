@@ -1,0 +1,73 @@
+{
+  "kind": "sweep",
+  "ok": false,
+  "checked_at": "2026-12-05T12:02:14.629Z",
+  "base_url": "https://vid.lyte.workers.dev",
+  "seed": "47517495894-1",
+  "pool_source": "fallback_corpus",
+  "count": 10,
+  "passed": 1,
+  "failed": 9,
+  "success_rate": 0.1,
+  "min_success_rate": 0.6,
+  "alert": {
+    "sent": true,
+    "skipped": ""
+  },
+  "failures": [
+    {
+      "asset": "movie/438631",
+      "provider": "framextv",
+      "error": "playlist_http_502"
+    },
+    {
+      "asset": "movie/12",
+      "provider": "framextv",
+      "error": "variant_http_451"
+    },
+    {
+      "asset": "movie/550",
+      "provider": "framextv",
+      "error": "segment_http_403"
+    },
+    {
+      "asset": "movie/872585",
+      "provider": "framextv",
+      "error": "segment_http_403"
+    },
+    {
+      "asset": "tv/85271/1/1",
+      "provider": "",
+      "error": "source_http_404"
+    },
+    {
+      "asset": "tv/94997/1/1",
+      "provider": "framextv",
+      "error": "playlist_http_502"
+    },
+    {
+      "asset": "tv/71446/1/1",
+      "provider": "",
+      "error": "source_http_404"
+    },
+    {
+      "asset": "tv/1668/1/1",
+      "provider": "framextv",
+      "error": "playlist_http_502"
+    },
+    {
+      "asset": "tv/71912/1/1",
+      "provider": "framextv",
+      "error": "playlist_http_502"
+    }
+  ],
+  "_meta": {
+    "kind": "sweep",
+    "published_at": "2026-12-05T12:02:28.236Z",
+    "workflow": "Random TMDB sweep",
+    "run_id": "47517495894",
+    "run_url": "https://github.com/shreyash7854/vidlyte/actions/runs/47517495894",
+    "ref": "main",
+    "event": "schedule"
+  }
+}
