@@ -1,0 +1,59 @@
+{
+  "kind": "watchdog",
+  "ok": false,
+  "checked_at": "2026-12-19T13:33:02.214Z",
+  "base_url": "https://vid.lyte.workers.dev",
+  "assets": [
+    "tv/66732/1/1",
+    "movie/550"
+  ],
+  "checks": [
+    {
+      "step": "readiness",
+      "latencyMs": 1994,
+      "canary": {
+        "ok": true,
+        "checked_at": "2026-12-19T13:33:02.378Z",
+        "latency_ms": 1144,
+        "asset": "tv/66732/1/1",
+        "provider": "framextv",
+        "audio_tracks": 1,
+        "error": "",
+        "attempts": [
+          {
+            "provider": "framextv",
+            "asset": "tv/66732/1/1",
+            "ok": true,
+            "latency_ms": 1144,
+            "error": ""
+          }
+        ]
+      },
+      "version": 1
+    }
+  ],
+  "failure": {
+    "step": "master tv/66732/1/1",
+    "detail": "HTTP 502 or invalid playlist",
+    "extra": {
+      "http": 502,
+      "latencyMs": 2068
+    }
+  },
+  "alert": {
+    "sent": false,
+    "skipped": "cooldown"
+  },
+  "consecutive_failures": 1,
+  "last_success_at": "2026-12-02T02:09:23.837Z",
+  "last_failure_at": "2026-12-19T13:33:02.214Z",
+  "_meta": {
+    "kind": "watchdog",
+    "published_at": "2026-12-19T13:33:06.527Z",
+    "workflow": "Uptime watchdog",
+    "run_id": "50493535506",
+    "run_url": "https://github.com/shreyash7854/vidlyte/actions/runs/50493535506",
+    "ref": "main",
+    "event": "schedule"
+  }
+}
