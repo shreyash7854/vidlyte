@@ -1,0 +1,66 @@
+{
+  "kind": "watchdog",
+  "ok": true,
+  "checked_at": "2027-01-02T08:29:14.732Z",
+  "base_url": "https://vid.lyte.workers.dev",
+  "assets": [
+    "tv/66732/1/1",
+    "movie/550"
+  ],
+  "checks": [
+    {
+      "step": "readiness",
+      "latencyMs": 2166,
+      "canary": {
+        "ok": true,
+        "checked_at": "2027-01-02T08:29:14.880Z",
+        "latency_ms": 1603,
+        "asset": "tv/66732/1/1",
+        "provider": "framextv",
+        "audio_tracks": 1,
+        "error": "",
+        "attempts": [
+          {
+            "provider": "framextv",
+            "asset": "tv/66732/1/1",
+            "ok": true,
+            "latency_ms": 1603,
+            "error": ""
+          }
+        ]
+      },
+      "version": 1
+    },
+    {
+      "step": "asset tv/66732/1/1",
+      "latencyMs": 2353,
+      "audioTracks": 1,
+      "subtitles": 1,
+      "provider": "framextv"
+    },
+    {
+      "step": "asset movie/550",
+      "latencyMs": 3109,
+      "audioTracks": 1,
+      "subtitles": 1,
+      "provider": "framextv"
+    }
+  ],
+  "failure": null,
+  "alert": {
+    "sent": false,
+    "skipped": ""
+  },
+  "consecutive_failures": 0,
+  "last_success_at": "2027-01-02T08:29:14.732Z",
+  "last_failure_at": "",
+  "_meta": {
+    "kind": "watchdog",
+    "published_at": "2027-01-02T08:29:22.362Z",
+    "workflow": "Uptime watchdog",
+    "run_id": "53272368891",
+    "run_url": "https://github.com/shreyash7854/vidlyte/actions/runs/53272368891",
+    "ref": "main",
+    "event": "schedule"
+  }
+}
