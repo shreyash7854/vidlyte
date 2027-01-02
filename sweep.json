@@ -1,0 +1,33 @@
+{
+  "kind": "sweep",
+  "ok": true,
+  "checked_at": "2027-01-02T10:28:18.963Z",
+  "base_url": "https://vid.lyte.workers.dev",
+  "seed": "53284674038-1",
+  "pool_source": "fallback_corpus",
+  "count": 10,
+  "passed": 9,
+  "failed": 1,
+  "success_rate": 0.9,
+  "min_success_rate": 0.6,
+  "alert": {
+    "sent": false,
+    "skipped": "not_needed"
+  },
+  "failures": [
+    {
+      "asset": "tv/71446/1/1",
+      "provider": "framextv",
+      "error": "playlist_http_502"
+    }
+  ],
+  "_meta": {
+    "kind": "sweep",
+    "published_at": "2027-01-02T10:28:28.427Z",
+    "workflow": "Random TMDB sweep",
+    "run_id": "53284674038",
+    "run_url": "https://github.com/shreyash7854/vidlyte/actions/runs/53284674038",
+    "ref": "main",
+    "event": "schedule"
+  }
+}
